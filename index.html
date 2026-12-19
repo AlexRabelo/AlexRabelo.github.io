@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="text-scale" content="scale">
 <title>Alex Rabelo — Cloud AWS · SRE / DevOps / Platform Engineer</title>
 <meta name="description" content="Alex Rabelo — Especialista em infraestrutura Cloud AWS, SRE e DevOps com 28+ anos em ambientes críticos corporativos. Linux, Terraform, Kubernetes, FinOps e Ciência de Dados. São Paulo, SP.">
 <link rel="canonical" href="https://alexrabelo.github.io/">
@@ -29,20 +28,14 @@
 
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta name="theme-color" content="#050607">
+<meta name="theme-color" content="#0b0d10">
 <link rel="apple-touch-icon" href="favicon.svg">
 
 <!-- Fontes -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" integrity="sha384-HtnMj0gaOSktiF51BIZVdqLQy2PolXGD/UuieJZIIjqNDRibBTJqGaZsSJHFjs4q" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" integrity="sha384-HtnMj0gaOSktiF51BIZVdqLQy2PolXGD/UuieJZIIjqNDRibBTJqGaZsSJHFjs4q" crossorigin="anonymous" referrerpolicy="no-referrer">
-<noscript>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" integrity="sha384-HtnMj0gaOSktiF51BIZVdqLQy2PolXGD/UuieJZIIjqNDRibBTJqGaZsSJHFjs4q" crossorigin="anonymous" referrerpolicy="no-referrer">
-</noscript>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-
-<!-- CSS não crítico -->
 <link rel="stylesheet" href="assets/css/styles.css">
 
 <!-- JSON-LD -->
@@ -76,288 +69,270 @@
 }
 </script>
 </head>
-
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="site-header">
-  <div class="container">
-    <span class="boot-prompt" aria-hidden="true"># alex_rabelo<span class="boot-cursor">_</span></span>
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="#sobre">sobre</a>
-      <a href="#projetos">projetos</a>
-      <a href="#experiencia">experiência</a>
-      <a href="#formacao">formação</a>
-      <a href="#contato">contato</a>
-    </nav>
-    <span class="status">
-      <span class="status-dot" aria-hidden="true"></span>online
-    </span>
-  </div>
-</header>
-
-<main id="conteudo">
-
-  <section class="hero" id="hero">
-    <div class="container">
-      <h1>Alex Rabelo</h1>
-      <p class="headline">LINUX / CLOUD / SRE / Platform Engineer / DevOps · São Paulo, SP, Brasil</p>
-      <p class="lede">Especialista em infraestrutura cloud e Linux com mais de 28 anos em ambientes críticos, unindo SRE, Platform Engineering e automação com IA em operações.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contato">contato</a>
-        <a class="btn" href="#projetos">ver projetos</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="mono">alex.rabelo</span>
+        <span class="tag-env">PROD · SAO-PAULO</span>
       </div>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cmd-trigger" id="cmdBtn" type="button" aria-label="Abrir busca rápida">
+        <span>Buscar</span>
+        <kbd>Ctrl K</kbd>
+      </button>
     </div>
-  </section>
+  </header>
 
-  <section class="section" id="sobre">
-    <div class="container">
-      <span class="section-head">sobre</span>
-      <h2>perfil</h2>
-      <p class="abordagem">Minha abordagem une domínio técnico de infraestrutura com uso real de IA para automação, sempre com transparência: eu arquiteto, testo e opero. A IA é copiloto, nunca autora.</p>
-
-      <h3>Atuação</h3>
-      <p>Administração Linux (RHEL, CentOS, Debian, Ubuntu), automação de infraestrutura, Infraestrutura como Código com Terraform, containers Docker e Kubernetes, pipelines CI/CD e observabilidade.</p>
-
-      <h3>Stack técnica</h3>
-      <div class="sobre-grid">
-        <div class="stack-area">
-          <span class="stack-label">stack técnica</span>
-          <div class="stack-btns">
-            <span class="stack-btn">AWS</span>
-            <span class="stack-btn">Ansible</span>
-            <span class="stack-btn">Azure</span>
-            <span class="stack-btn">Bash</span>
-            <span class="stack-btn">Docker</span>
-            <span class="stack-btn">FinOps</span>
-            <span class="stack-btn">GitHub</span>
-            <span class="stack-btn">GitHub Actions</span>
-            <span class="stack-btn">GitOps</span>
-            <span class="stack-btn">Grafana</span>
-            <span class="stack-btn">Jenkins</span>
-            <span class="stack-btn">Kubernetes</span>
-            <span class="stack-btn">LLMOps</span>
-            <span class="stack-btn">Linux</span>
-            <span class="stack-btn">Observabilidade</span>
-            <span class="stack-btn">PowerShell</span>
-            <span class="stack-btn">Python</span>
-            <span class="stack-btn">RAG</span>
-            <span class="stack-btn">Red Hat</span>
-            <span class="stack-btn">Shell Script</span>
-            <span class="stack-btn">Terraform</span>
-            <span class="stack-btn">VMware</span>
-            <span class="stack-btn">Windows Server</span>
-          </div>
+  <main class="wrap" id="conteudo">
+    <section class="bento-grid" aria-label="Resumo operacional">
+      <article class="card card-hero">
+        <div>
+          <p class="eyebrow mono">LINUX · CLOUD AWS · SRE · PLATFORM ENGINEER · DEVOPS</p>
+          <h1>Alex Luiz Rabelo</h1>
+          <p class="lede">Especialista em infraestrutura crítica corporativa há 28+ anos. Eu arquiteto, testo e opero ambientes Linux, Cloud AWS/Azure, Terraform e Kubernetes — usando IA como copiloto operacional, nunca como autora.</p>
         </div>
-        <div class="info-area" aria-label="Dados profissionais">
-          <div class="info-card info-card-hero">
-            <span class="info-led" aria-hidden="true"></span>
-            <span class="info-label">tempo de atuação</span>
-            <span class="info-valor-hero">28+</span>
-            <span class="info-valor">anos de experiência</span>
-          </div>
-          <div class="info-card">
-            <span class="info-led" aria-hidden="true"></span>
-            <span class="info-label">emprego atual</span>
-            <span class="info-valor">Dexian Brasil · cliente BNP Paribas Cardif</span>
-          </div>
-          <div class="info-card">
-            <span class="info-led" aria-hidden="true"></span>
-            <span class="info-label">seguradoras</span>
-            <span class="info-valor">BRASILSEG · BBMAPFRE · MAPFRE . NOSSA CAIXA MAPFRE</span>
-            <span class="info-valor-menor">ambientes críticos financeiros</span>
-          </div>
-          <div class="info-card">
-            <span class="info-led" aria-hidden="true"></span>
-            <span class="info-label">foco</span>
-            <span class="info-valor">Linux · Cloud · SRE · IA</span>
-          </div>
+        <div class="actions">
+          <a class="btn btn-solid" href="#projetos">Explorar projetos</a>
+          <a class="btn btn-ghost" href="mailto:alexrabelo@gmail.com">alexrabelo@gmail.com</a>
         </div>
+      </article>
+
+      <article class="card card-kpi">
+        <span class="kpi-label mono">UPTIME / EXPERIÊNCIA</span>
+        <strong class="kpi-value">28+ <small>anos</small></strong>
+        <p class="kpi-sub">Missão crítica em seguradoras e finanças (BNP Paribas Cardif, Brasilseg, BBMapfre, Mapfre).</p>
+        <svg class="spark" viewBox="0 0 200 40" aria-hidden="true">
+          <polyline fill="none" stroke="#10b981" stroke-width="2" points="0,34 25,30 50,32 75,24 100,26 125,18 150,14 175,10 200,4"/>
+        </svg>
+      </article>
+
+      <article class="card card-status">
+        <span class="kpi-label mono">ATUAÇÃO ATUAL</span>
+        <strong class="status-title">Dexian Brasil</strong>
+        <p class="kpi-sub">Cliente BNP Paribas Cardif · Condução de DRS, Linux, Windows Server e JBoss-EAP.</p>
+        <div class="mini-metrics mono">
+          <span>DRS: ACTIVE</span>
+          <span>RHCSA: 140-195-488</span>
+        </div>
+      </article>
+
+      <article class="card card-stack">
+        <div class="stack-head">
+          <span class="kpi-label mono">FILTRAR PROJETOS POR STACK</span>
+          <button class="reset-btn mono" id="resetFilter" type="button">limpar filtro</button>
+        </div>
+        <div class="chips" id="stackFilters">
+          <button class="chip active" data-tag="all" type="button">Todos</button>
+          <button class="chip" data-tag="linux" type="button">Linux</button>
+          <button class="chip" data-tag="ia" type="button">IA / LLMOps</button>
+          <button class="chip" data-tag="aws" type="button">AWS / Terraform</button>
+          <button class="chip" data-tag="bash" type="button">Bash / SRE</button>
+          <button class="chip" data-tag="python" type="button">Python / ML</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow mono">REPOSITÓRIOS VERIFICADOS</span>
+          <h2>Projetos</h2>
+        </div>
+        <span class="mono count-label" id="projectCount">8 repositórios</span>
       </div>
-    </div>
-  </section>
 
-  <section class="section" id="projetos">
-    <div class="container">
-      <span class="section-head">processos</span>
-      <h2>projetos</h2>
-      <p class="section-sub">Cada projeto está documentado em seu próprio repositório no GitHub, com escopo declarado e seção de transparência de IA.</p>
-
-      <div class="modulos-table-wrap">
-        <table class="modulos">
-          <caption>Projetos</caption>
+      <div class="table-box">
+        <table>
           <thead>
             <tr>
               <th scope="col">PID</th>
-              <th scope="col">NOME</th>
-              <th scope="col">STACK</th>
-              <th scope="col">ATUALIZADO</th>
+              <th scope="col">Repositório</th>
+              <th scope="col">Stack</th>
+              <th scope="col">Atualizado</th>
             </tr>
           </thead>
-          <tbody>
-            <tr>
-              <td>001</td>
-              <td><a href="https://github.com/AlexRabelo/wsl2-enterprise-linux-lab" target="_blank" rel="noopener noreferrer">wsl2-enterprise-linux-lab</a></td>
-              <td>RHEL 10 · CentOS 10 · AL2023/2027 · WSL2</td>
-              <td>nov/2026</td>
+          <tbody id="projectRows">
+            <tr data-tags="linux ia">
+              <td class="mono muted">001</td>
+              <td><a href="https://github.com/AlexRabelo/linux-ai-sysadmin-lab" target="_blank" rel="noopener noreferrer">linux-ai-sysadmin-lab</a> <span class="badge-new">NOVO</span></td>
+              <td class="mono">Ubuntu 26.04 · OpenCode · Plan/Build · SKILL.md</td>
+              <td class="mono muted">dez/2026</td>
             </tr>
-            <tr>
-              <td>002</td>
-              <td><a href="https://github.com/AlexRabelo/lab-al2023-virtualbox" target="_blank" rel="noopener noreferrer">lab-al2023-virtualbox</a></td>
-              <td>Amazon Linux 2023 · VirtualBox · Cloud-Init</td>
-              <td>nov/2026</td>
-            </tr>
-            <tr>
-              <td>003</td>
+            <tr data-tags="linux bash">
+              <td class="mono muted">002</td>
               <td><a href="https://github.com/AlexRabelo/ShellScript" target="_blank" rel="noopener noreferrer">ShellScript</a></td>
-              <td>Bash · SRE · ShellCheck · Bats</td>
-              <td>nov/2026</td>
+              <td class="mono">Bash · SRE · ShellCheck · Bats</td>
+              <td class="mono muted">dez/2026</td>
             </tr>
-            <tr>
-              <td>004</td>
+            <tr data-tags="linux">
+              <td class="mono muted">003</td>
+              <td><a href="https://github.com/AlexRabelo/wsl2-enterprise-linux-lab" target="_blank" rel="noopener noreferrer">wsl2-enterprise-linux-lab</a></td>
+              <td class="mono">RHEL 10 · CentOS 10 · AL2023/2027 · WSL2</td>
+              <td class="mono muted">nov/2026</td>
+            </tr>
+            <tr data-tags="linux">
+              <td class="mono muted">004</td>
+              <td><a href="https://github.com/AlexRabelo/lab-al2023-virtualbox" target="_blank" rel="noopener noreferrer">lab-al2023-virtualbox</a></td>
+              <td class="mono">Amazon Linux 2023 · VirtualBox · Cloud-Init</td>
+              <td class="mono muted">nov/2026</td>
+            </tr>
+            <tr data-tags="python ia">
+              <td class="mono muted">005</td>
               <td><a href="https://github.com/AlexRabelo/ProjetoAplicado_03" target="_blank" rel="noopener noreferrer">ProjetoAplicado_03</a></td>
-              <td>Machine Learning · Recomendação de livros</td>
-              <td>set/2025</td>
+              <td class="mono">Machine Learning · Recomendação de livros</td>
+              <td class="mono muted">set/2025</td>
             </tr>
-            <tr>
-              <td>005</td>
+            <tr data-tags="aws">
+              <td class="mono muted">006</td>
               <td><a href="https://github.com/AlexRabelo/iac-aws-terraform-demo" target="_blank" rel="noopener noreferrer">iac-aws-terraform-demo</a></td>
-              <td>Terraform · AWS · IaC · DevOps</td>
-              <td>set/2025</td>
+              <td class="mono">Terraform · AWS · IaC · DevOps</td>
+              <td class="mono muted">set/2025</td>
             </tr>
-            <tr>
-              <td>006</td>
+            <tr data-tags="python">
+              <td class="mono muted">007</td>
               <td><a href="https://github.com/AlexRabelo/dio-lab-open-source" target="_blank" rel="noopener noreferrer">dio-lab-open-source</a></td>
-              <td>Jupyter Notebook · DIO Open Source Lab</td>
-              <td>jul/2024</td>
+              <td class="mono">Jupyter Notebook · DIO Open Source Lab</td>
+              <td class="mono muted">jul/2024</td>
             </tr>
-            <tr>
-              <td>007</td>
+            <tr data-tags="python">
+              <td class="mono muted">008</td>
               <td><a href="https://github.com/AlexRabelo/python-week-2022" target="_blank" rel="noopener noreferrer">python-week-2022</a></td>
-              <td>Python · Python Week 2022 Template</td>
-              <td>abr/2022</td>
+              <td class="mono">Python · Python Week 2022 Template</td>
+              <td class="mono muted">abr/2022</td>
             </tr>
           </tbody>
         </table>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="experiencia">
-    <div class="container">
-      <span class="section-head">log</span>
-      <h2>experiência</h2>
-      <p class="section-sub">Trajetória em infraestrutura, cloud e automação em ambientes de missão crítica.</p>
-
-      <div class="timeline">
-        <article class="entry service-card">
-          <span class="timestamp">[abr/2026]</span>
-          <div class="entry-body">
-            <h3>Analista de Infraestrutura Especialista</h3>
-            <p class="empresa">Dexian Brasil · São Paulo, SP</p>
-            <p>Especialista em infraestrutura em projetos estratégicos para o cliente BNP Paribas Cardif, com responsabilidade sobre ambientes críticos da companhia. Condução de DRS (Disaster Recovery Site), incluindo testes e validação de continuidade de negócio, além da atualização e migração de serviços em ambientes Windows Server, Linux e middleware JBoss-EAP.</p>
+    <section class="two-col" id="experiencia">
+      <div class="card">
+        <span class="eyebrow mono">HISTÓRICO</span>
+        <h2>Experiência</h2>
+        <div class="log-list">
+          <div class="log-item">
+            <span class="mono date">abr/2026 — atual</span>
+            <h3>Analista de Infraestrutura Especialista · Dexian Brasil</h3>
+            <p>Especialista em infraestrutura para o cliente BNP Paribas Cardif. Condução de DRS (Disaster Recovery Site), testes de continuidade de negócio, atualização e migração em Windows Server, Linux e middleware JBoss-EAP.</p>
           </div>
-        </article>
-
-        <article class="entry service-card">
-          <span class="timestamp">[nov/2018<br>jan/2026]</span>
-          <div class="entry-body">
-            <h3>Especialista em Infraestrutura</h3>
-            <p class="empresa">Brasilseg · São Paulo, SP</p>
-            <p>Atuação em ambiente de Datacenter e Cloud, com projetos de infraestrutura, arquitetura, sustentação e segurança. Contribuição na implantação, migração e modernização de serviços em AWS e Azure.</p>
+          <div class="log-item">
+            <span class="mono date">nov/2018 — jan/2026</span>
+            <h3>Especialista em Infraestrutura · Brasilseg</h3>
+            <p>Atuação em Datacenter e Cloud (AWS e Azure) com projetos de arquitetura, sustentação, segurança, migração e modernização de serviços críticos.</p>
           </div>
-        </article>
-
-        <article class="entry service-card">
-          <span class="timestamp">[set/2025<br><br>ago/2026]</span>
-          <div class="entry-body">
-            <h3>Mentor Voluntário</h3>
-            <p class="empresa">Escola da Nuvem · Remoto</p>
-            <p>Apoio no desenvolvimento de alunos em tecnologia, contribuindo para inclusão social e formação de novos profissionais para o mercado de trabalho.</p>
+          <div class="log-item">
+            <span class="mono date">set/2025 — ago/2026</span>
+            <h3>Mentor Voluntário · Escola da Nuvem</h3>
+            <p>Apoio no desenvolvimento técnico de alunos em tecnologia e formação de novos profissionais para o mercado de Cloud.</p>
           </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="formacao">
-    <div class="container">
-      <span class="section-head">formação</span>
-      <h2>formação</h2>
-
-      <h3>Ciência de Dados</h3>
-      <p><strong>Universidade Presbiteriana Mackenzie</strong><br>
-      fev 2024 · jul 2026 (concluído)<br>
-      Foco em aplicar machine learning e agentes de IA, troubleshooting, análise de eventos e diagnóstico assistido por LLMs, à operação de ambientes complexos.</p>
-
-      <h3>Certificação</h3>
-      <ul class="cert-list" role="list">
-        <li>RHCSA — Red Hat Certified System Administrator (out/2014, expirado)</li>
-      </ul>
-
-      <h3>Cursos e treinamentos</h3>
-      <ul class="cursos-list" role="list">
-        <li>Red Hat System Administration I (RH124): Ver. 9.3 Training Badge</li>
-        <li>Red Hat System Administration II (RH134): Ver. 10 Training Badge</li>
-        <li>Red Hat Technical Workshop: Getting started with RHEL 10 Training Badge (dez/2025)</li>
-        <li>Red Hat Technical Workshop: Azure Red Hat OpenShift (ARO) Training Badge (jul/2024)</li>
-        <li>AWS Academy Graduate: Cloud Foundations Training Badge</li>
-        <li>The World of Docker &amp; Kubernetes: Cluster Swarm, Prometheus &amp; Grafana<br>Training Badge - FIAP (out/2024)</li>
-        <li>Versionamento de Código com Git e GitHub: Training Badge</li>
-        <li>Linux Unhatched: Training Badge (Cisco)</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section" id="contato">
-    <div class="container">
-      <span class="section-head">endpoint_contato</span>
-      <h2>contato</h2>
-      <p class="section-sub">Especialista em Linux, Infraestrutura Cloud, DevOps & SRE, aplicando IA à automação de infraestrutura. Disponível para conversar sobre plataformas de IA, Linux, SRE, DevOps e Cloud.</p>
-
-      <div class="endpoint-box service-card">
-        <p class="endpoint-label">canais:</p>
-        <div class="social-icons">
-
-          <a class="icon-link" href="mailto:alexrabelo@gmail.com" aria-label="Enviar e-mail para Alex Rabelo">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22,6 12,13 2,6"/>
-            </svg>
-            <span>e-mail</span>
-          </a>
-
-          <a class="icon-link" href="https://www.linkedin.com/in/alexrabelo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Alex Rabelo">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="none" aria-hidden="true" focusable="false">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-              <rect x="2" y="9" width="4" height="12"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-            <span>linkedin</span>
-          </a>
-
-          <a class="icon-link" href="https://github.com/AlexRabelo" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Alex Rabelo">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="none" aria-hidden="true" focusable="false">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-            </svg>
-            <span>github</span>
-          </a>
-
         </div>
-        <p class="endpoint-dados">alexrabelo@gmail.com · São Paulo, SP, Brasil</p>
       </div>
+
+      <div class="card" id="formacao">
+        <span class="eyebrow mono">FORMAÇÃO &amp; CREDENCIAIS</span>
+        <h2>Base Acadêmica e Treinamentos</h2>
+        <div class="log-list">
+          <div class="log-item">
+            <span class="mono date">fev/2024 — jul/2026 (concluído)</span>
+            <h3>Ciência de Dados · Universidade Presbiteriana Mackenzie</h3>
+            <p>Foco em aplicar machine learning, agentes de IA, troubleshooting e diagnóstico assistido por LLMs à operação de ambientes complexos.</p>
+          </div>
+          <div class="log-item">
+            <span class="mono date">Certificação &amp; Badges</span>
+            <h3>RHCSA — Red Hat Certified System Administrator</h3>
+            <p class="cert-id">out/2014 (expirado) · Credencial 140-195-488</p>
+            <ul class="cursos-mini">
+              <li>Red Hat System Administration I (RH124): Ver. 9.3</li>
+              <li>Red Hat System Administration II (RH134): Ver. 10</li>
+              <li>Red Hat Technical Workshop: RHEL 10 (dez/2025)</li>
+              <li>Azure Red Hat OpenShift (ARO) Workshop (jul/2024)</li>
+              <li>AWS Academy Graduate: Cloud Foundations</li>
+              <li>Docker &amp; Kubernetes: Swarm, Prometheus &amp; Grafana (FIAP, out/2024)</li>
+              <li>Git e GitHub · Linux Unhatched (Cisco)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card contact-bar" id="contato">
+      <div>
+        <span class="eyebrow mono">CONTATO DIRETO</span>
+        <h2>Disponível para Linux, Cloud AWS, SRE, DevOps e Plataformas de IA</h2>
+        <p class="kpi-sub">alexrabelo@gmail.com · São Paulo, SP, Brasil</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-solid" href="mailto:alexrabelo@gmail.com">E-mail</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/alexrabelo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/AlexRabelo" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Alex Luiz Rabelo · LINUX / CLOUD / Platform Engineer / DevOps / SRE · Atualizado: 18/Dez/2026</span>
+    <span>Transparência de IA: Compilei este arquivo com auxílio de ferramentas de IA e revisei/testei tudo manualmente.</span>
+  </footer>
+
+  <dialog id="cmdModal" class="cmd-modal" aria-label="Navegação rápida">
+    <div class="cmd-box">
+      <input id="cmdInput" type="text" placeholder="Digite para navegar (ex: projetos, linux-ai, shellscript, contato)..." autocomplete="off">
+      <ul id="cmdList">
+        <li><a href="#projetos">Ir para Projetos</a></li>
+        <li><a href="https://github.com/AlexRabelo/linux-ai-sysadmin-lab" target="_blank" rel="noopener noreferrer">Abrir linux-ai-sysadmin-lab</a></li>
+        <li><a href="https://github.com/AlexRabelo/ShellScript" target="_blank" rel="noopener noreferrer">Abrir ShellScript</a></li>
+        <li><a href="#experiencia">Ir para Experiência</a></li>
+        <li><a href="#formacao">Ir para Formação e Certificações</a></li>
+        <li><a href="mailto:alexrabelo@gmail.com">Enviar e-mail (alexrabelo@gmail.com)</a></li>
+      </ul>
     </div>
-  </section>
+  </dialog>
 
-</main>
+  <script>
+    const chips = document.querySelectorAll('#stackFilters .chip');
+    const rows = document.querySelectorAll('#projectRows tr');
+    const countEl = document.getElementById('projectCount');
 
-<footer>
-  <div class="container">
-    <p class="footer-line">Alex Luiz Rabelo · LINUX / CLOUD / Platform Engineer / DevOps / SRE · São Paulo, SP, Brasil</p>
-    <p class="footer-line footer-data">Última atualização: 29/Nov/2026</p>
-    <p class="footer-ia">Transparência de IA: Compilei este arquivo com auxílio de ferramentas de IA e revisei/testei tudo manualmente.</p>
-  </div>
-</footer>
+    function applyFilter(tag) {
+      let visible = 0;
+      rows.forEach(r => {
+        const show = tag === 'all' || r.dataset.tags.split(' ').includes(tag);
+        r.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      countEl.textContent = `${visible} ${visible === 1 ? 'repositório' : 'repositórios'}`;
+      chips.forEach(c => c.classList.toggle('active', c.dataset.tag === tag));
+    }
 
+    chips.forEach(c => c.addEventListener('click', () => applyFilter(c.dataset.tag)));
+    document.getElementById('resetFilter').addEventListener('click', () => applyFilter('all'));
+
+    const modal = document.getElementById('cmdModal');
+    const input = document.getElementById('cmdInput');
+    document.getElementById('cmdBtn').addEventListener('click', () => { modal.showModal(); input.focus(); });
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        modal.open ? modal.close() : (modal.showModal(), input.focus());
+      }
+    });
+    modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase();
+      document.querySelectorAll('#cmdList li').forEach(li => {
+        li.style.display = li.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    });
+    document.querySelectorAll('#cmdList a').forEach(a => a.addEventListener('click', () => modal.close()));
+  </script>
 </body>
 </html>
