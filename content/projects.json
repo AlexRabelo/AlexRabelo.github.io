@@ -1,5 +1,23 @@
 [
   {
+    "name": "linux-ai-sysadmin-lab",
+    "description": "Laboratório prático de IA como copiloto operacional no Ubuntu Server 26.04 LTS (OpenCode, Plan/Build, AGENTS.md e SKILL.md)",
+    "url": "https://github.com/AlexRabelo/linux-ai-sysadmin-lab",
+    "language": "Shell",
+    "topics": ["linux", "ubuntu", "opencode", "ai-agents", "sysadmin", "devops", "sre"],
+    "stars": 0,
+    "updated_at": "2026-12-18"
+  },
+  {
+    "name": "ShellScript",
+    "description": "Curso prático de Shell Script (Bash) do zero à automação SRE: 16 módulos, ShellCheck, Bats, observabilidade e AWS CLI",
+    "url": "https://github.com/AlexRabelo/ShellScript",
+    "language": "Shell",
+    "topics": ["bash", "shell-script", "linux", "sre", "devops", "shellcheck", "bats"],
+    "stars": 0,
+    "updated_at": "2026-12-18"
+  },
+  {
     "name": "wsl2-enterprise-linux-lab",
     "description": "Enterprise Linux Lab no WSL 2: RHEL 10.2, CentOS Stream 10, Amazon Linux 2023 e AL2027 Preview com systemd, OpenSSH e script de auditoria",
     "url": "https://github.com/AlexRabelo/wsl2-enterprise-linux-lab",
@@ -14,15 +32,6 @@
     "url": "https://github.com/AlexRabelo/lab-al2023-virtualbox",
     "language": "Shell",
     "topics": ["amazon-linux-2023", "virtualbox", "cloud-init", "linux", "sre", "aws"],
-    "stars": 0,
-    "updated_at": "2026-11-14"
-  },
-  {
-    "name": "ShellScript",
-    "description": "Curso prático de Shell Script (Bash) do zero à automação SRE: 16 módulos, ShellCheck, Bats, observabilidade e AWS CLI",
-    "url": "https://github.com/AlexRabelo/ShellScript",
-    "language": "Shell",
-    "topics": ["bash", "shell-script", "linux", "sre", "devops", "shellcheck", "bats"],
     "stars": 0,
     "updated_at": "2026-11-14"
   },
